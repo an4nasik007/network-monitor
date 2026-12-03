@@ -1,0 +1,14 @@
+# Go binaries
+*.exe
+*.out
+*.test
+
+# IDE
+.idea/
+.vscode/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
